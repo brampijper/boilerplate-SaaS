@@ -1,13 +1,69 @@
 @import "tailwindcss";
-
-/* Your custom CSS here */
-:root {
-    /* CSS custom properties for your SaaS brand */
-    --brand-primary: #3b82f6;
-    --brand-secondary: #64748b;
+@plugin "daisyui" {
+    themes: light --default, dreamsky;
 }
 
-/* Global styles that support your component architecture */
-body {
-    line-height: normal;
+@plugin "daisyui/theme" {
+  name: "dreamsky";
+  default: true; /* set as default */
+  prefersdark: false; /* set as default dark mode (prefers-color-scheme:dark) */
+  color-scheme: light; /* color of browser-provided UI */
+
+  /* Base colors - using sky-100, sky-50, and white for backgrounds */
+  --color-base-100: oklch(98% 0.02 220); /* Very light sky blue - white with hint of blue */
+  --color-base-200: oklch(95% 0.05 220); /* sky-100 equivalent #e0f2fe */
+  --color-base-300: oklch(88% 0.10 220); /* sky-200 equivalent #bae6fd */
+  --color-base-content: oklch(25% 0.08 220); /* Dark blue-gray for text */
+
+  /* Primary - main sky blue */
+  --color-primary: oklch(80% 0.15 220); /* sky-300 equivalent #7dd3fc */
+  --color-primary-content: oklch(98% 0.01 220); /* White text on primary */
+
+  /* Secondary - warm peach/orange accent */
+  --color-secondary: oklch(87% 0.08 60); /* orange-200 equivalent #fed7aa */
+  --color-secondary-content: oklch(30% 0.05 60); /* Dark orange for text */
+
+  /* Accent - lighter peach for subtle highlights */
+  --color-accent: oklch(93% 0.06 50); /* orange-100 equivalent #ffedd5 */
+  --color-accent-content: oklch(35% 0.08 50); /* Darker orange-brown for text */
+
+  /* Neutral - balanced blue-gray */
+  --color-neutral: oklch(60% 0.08 220); /* Medium blue-gray */
+  --color-neutral-content: oklch(98% 0.01 220); /* White text on neutral */
+
+  /* Info - using primary sky blue theme */
+  --color-info: oklch(75% 0.12 220); /* Lighter sky blue */
+  --color-info-content: oklch(98% 0.01 220); /* White text */
+
+  /* Success - soft mint green that complements sky */
+  --color-success: oklch(75% 0.15 150); /* Soft green */
+  --color-success-content: oklch(98% 0.01 150); /* White text */
+
+  /* Warning - warm amber that fits the peach theme */
+  --color-warning: oklch(82% 0.15 65); /* Warm amber */
+  --color-warning-content: oklch(25% 0.05 65); /* Dark brown text */
+
+  /* Error - soft coral that harmonizes with sky and peach */
+  --color-error: oklch(70% 0.15 25); /* Soft coral red */
+  --color-error-content: oklch(98% 0.01 25); /* White text */
+
+  /* Border radius - softer, more organic feeling */
+  --radius-selector: 1.25rem; /* More rounded for dreamy feel */
+  --radius-field: 0.5rem; /* Softer input fields */
+  --radius-box: 0.75rem; /* Gentle card corners */
+
+  /* Base sizes */
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+
+  /* Border size - slightly thicker for better definition */
+  --border: 1.5px;
+
+  /* Effects - enhanced for dreamy atmosphere */
+  --depth: 2; /* More pronounced shadows */
+  --noise: 0.1; /* Subtle texture */
+}
+
+html {
+    scroll-behavior: smooth;
 }
