@@ -1,0 +1,14 @@
+{
+  "name": "boilerplate-saas",
+  "version": "1.0.0",
+  "description": "Vue 3 + Node.js SaaS boilerplate",
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "cd server && npm run dev",
+    "client:dev": "cd client && npm run dev",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
