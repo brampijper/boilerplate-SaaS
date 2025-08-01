@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Your custom CSS here */
+:root {
+    /* CSS custom properties for your SaaS brand */
+    --brand-primary: #3b82f6;
+    --brand-secondary: #64748b;
+}
+
+/* Global styles that support your component architecture */
+body {
+    line-height: normal;
+}
